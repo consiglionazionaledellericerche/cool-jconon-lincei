@@ -1,6 +1,6 @@
 repository:
   base:
-    url: http://localhost:9080/alfresco/
+    url: http://localhost:8080/alfresco/
 user:
   admin:
     password: admin
@@ -24,3 +24,12 @@ hazelcast:
   instance:
     name: lincei
 
+# Nuovo frontend selezioni-lincei (estende selezioni-online): indirizzi ammessi per i link delle mail di
+# registrazione e recupero password (separati da virgola)
+frontend:
+  urls: http://localhost:4200
+
+# nessuna sede Siper: la "Sede di lavoro prescelta" del bando non è obbligatoria
+call:
+  sede-id:
+    required: false

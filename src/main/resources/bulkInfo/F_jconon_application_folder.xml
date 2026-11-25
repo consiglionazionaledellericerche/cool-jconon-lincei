@@ -204,7 +204,6 @@
     <formFieldProperty name="stato_domanda"/>
     <formFieldProperty name="user"/>
     <formFieldProperty name="fl_dichiarazione_sanzioni_penali"/>
-    <formFieldProperty name="fl_dichiarazione_dati_personali"/>
     <formFieldProperty name="fl_dichiarazione_riapertura_domanda"/>
 
     <form name="filters">
@@ -294,7 +293,6 @@
     </form>
     <form name="affix_tabDichiarazioniConclusive">
         <formFieldProperty name="fl_dichiarazione_sanzioni_penali"/>
-        <formFieldProperty name="fl_dichiarazione_dati_personali"/>
     </form>
 
     <form name="form_dichiarazione_riapertura_domanda">

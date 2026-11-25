@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><!--
+  ~ Copyright (C) 2019  Consiglio Nazionale delle Ricerche
+  ~
+  ~     This program is free software: you can redistribute it and/or modify
+  ~     it under the terms of the GNU Affero General Public License as
+  ~     published by the Free Software Foundation, either version 3 of the
+  ~     License, or (at your option) any later version.
+  ~
+  ~     This program is distributed in the hope that it will be useful,
+  ~     but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  ~     GNU Affero General Public License for more details.
+  ~
+  ~     You should have received a copy of the GNU Affero General Public License
+  ~     along with this program.  If not, see <https://www.gnu.org/licenses/>.
+  -->
+
+<bulkInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.cnr.it/schema/BulkInfo_v2"
+          cmisQueryName="jconon_application:aspect_tutor" cmisTypeName="P:jconon_application:aspect_tutor"
+          longDescription="Aspect Tutor" shortDescription="Aspect Tutor"
+          xsi:schemaLocation="http://www.cnr.it/schema/BulkInfo_v2 BulkInfo_v2">
+
+    <fieldProperty inputType="TEXT" label="label.jconon_application_tutor_text" labelStyle="font-weight:normal"
+                   name="text_tutor"/>
+    <fieldProperty class="input-xlarge" inputType="TEXT" label="label.jconon_application_tutor_cognome" name="tutor_cognome"
+                   property="jconon_application:tutor_cognome">
+        <jsonvalidator required="true"/>
+    </fieldProperty>
+    <fieldProperty class="input-xlarge" inputType="TEXT" label="label.jconon_application_tutor_nome" name="tutor_nome"
+                   property="jconon_application:tutor_nome">
+        <jsonvalidator required="true"/>
+    </fieldProperty>
+    <fieldProperty inputType="TEXT" label="label.jconon_application_tutor_data_nascita" name="tutor_data_nascita"
+                   property="jconon_application:tutor_data_nascita" widget="ui.datepicker">
+    </fieldProperty>
+    <fieldProperty class="input-xlarge" inputType="TEXT" label="label.jconon_application_tutor_luogo_nascita"
+                   name="tutor_luogo_nascita" property="jconon_application:tutor_luogo_nascita">
+    </fieldProperty>
+    <fieldProperty class="input-large" inputType="TEXT" label="label.jconon_application_tutor_codice_fiscale"
+                   name="tutor_codice_fiscale" property="jconon_application:tutor_codice_fiscale">
+    </fieldProperty>
+    <fieldProperty class="input-xlarge" inputType="TEXT" label="label.jconon_application_tutor_qualifica" name="tutor_qualifica"
+                   property="jconon_application:tutor_qualifica">
+    </fieldProperty>
+    <fieldProperty class="input-xxlarge" inputType="TEXT" label="label.jconon_application_tutor_ente" name="tutor_ente"
+                   property="jconon_application:tutor_ente">
+        <jsonvalidator required="true"/>
+    </fieldProperty>
+    <fieldProperty class="input-xlarge" inputType="TEXT" label="label.jconon_application_tutor_email" name="tutor_email"
+                   property="jconon_application:tutor_email">
+        <jsonvalidator required="true" email="true"/>
+    </fieldProperty>
+
+    <formFieldProperty name="tutor_cognome"/>
+    <formFieldProperty name="tutor_nome"/>
+    <formFieldProperty name="tutor_data_nascita"/>
+    <formFieldProperty name="tutor_luogo_nascita"/>
+    <formFieldProperty name="tutor_codice_fiscale"/>
+    <formFieldProperty name="tutor_qualifica"/>
+    <formFieldProperty name="tutor_ente"/>
+    <formFieldProperty name="tutor_email"/>
+
+    <form name="P:jconon_application:aspect_tutor">
+        <formFieldProperty name="text_tutor"/>
+        <formFieldProperty name="tutor_cognome"/>
+        <formFieldProperty name="tutor_nome"/>
+        <formFieldProperty name="tutor_data_nascita"/>
+        <formFieldProperty name="tutor_luogo_nascita"/>
+        <formFieldProperty name="tutor_codice_fiscale"/>
+        <formFieldProperty name="tutor_qualifica"/>
+        <formFieldProperty name="tutor_ente"/>
+        <formFieldProperty name="tutor_email"/>
+    </form>
+    <printForm name="P:jconon_application:aspect_tutor">
+        <printFieldProperty name="tutor_cognome"/>
+        <printFieldProperty name="tutor_nome"/>
+        <printFieldProperty name="tutor_data_nascita"/>
+        <printFieldProperty name="tutor_luogo_nascita"/>
+        <printFieldProperty name="tutor_codice_fiscale"/>
+        <printFieldProperty name="tutor_qualifica"/>
+        <printFieldProperty name="tutor_ente"/>
+        <printFieldProperty name="tutor_email"/>
+    </printForm>
+
+</bulkInfo>

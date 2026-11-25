@@ -65,6 +65,9 @@
                    prefix="jconon_comunicazione" />
         <namespace uri="http://www.cnr.it/model/jconon_attachment/programma_di_mandato/cmis"
                    prefix="jconon_programma_di_mandato" />
+        <!-- Lincei: tipologie di allegato di premi e borse -->
+        <namespace uri="http://www.cnr.it/model/jconon_attachment/lincei/cmis"
+                   prefix="jconon_lincei_allegati"/>
     </namespaces>
     <types>
         <type name="jconon_attachment:document">
@@ -939,6 +942,180 @@
                 <aspect>jconon_attachment:document_from_rdp</aspect>
             </mandatory-aspects>
         </type>
+        <!-- Lincei: tipologie di allegato di premi e borse -->
+        <type name="jconon_lincei_allegati:programma_ricerca">
+            <title>Programma di ricerca</title>
+            <description>Programma di ricerca</description>
+            <parent>jconon_attachment:document_mono</parent>
+            <mandatory-aspects>
+                <aspect>jconon_attachment:generic_document</aspect>
+                <aspect>jconon_lincei_allegati:aspect_titolo</aspect>
+            </mandatory-aspects>
+        </type>
+        <type name="jconon_lincei_allegati:certificato_iscrizione_magistrale">
+            <title>Certificato di iscrizione al primo anno della Laurea Magistrale</title>
+            <description>Certificato di iscrizione al primo anno della Laurea Magistrale</description>
+            <parent>jconon_attachment:document_mono</parent>
+            <mandatory-aspects>
+                <aspect>jconon_attachment:generic_document</aspect>
+            </mandatory-aspects>
+        </type>
+        <type name="jconon_lincei_allegati:piano_studio">
+            <title>Piano di studio approvato dalla facoltà</title>
+            <description>Piano di studio approvato dalla facoltà</description>
+            <parent>jconon_attachment:document_mono</parent>
+            <mandatory-aspects>
+                <aspect>jconon_attachment:generic_document</aspect>
+                <aspect>jconon_lincei_allegati:aspect_titolo</aspect>
+            </mandatory-aspects>
+        </type>
+        <type name="jconon_lincei_allegati:tesi_laurea_triennale">
+            <title>Tesi di laurea triennale</title>
+            <description>Tesi di laurea triennale</description>
+            <parent>jconon_attachment:document_mono</parent>
+            <mandatory-aspects>
+                <aspect>jconon_attachment:generic_document</aspect>
+                <aspect>jconon_lincei_allegati:aspect_titolo</aspect>
+                <aspect>jconon_lincei_allegati:aspect_link</aspect>
+            </mandatory-aspects>
+        </type>
+        <type name="jconon_lincei_allegati:lettera_benestare_responsabile">
+            <title>Lettera di benestare del responsabile scientifico della ricerca presso l'istituto o il laboratorio ospitante</title>
+            <description>Lettera di benestare del responsabile scientifico della ricerca presso l'istituto o il laboratorio ospitante</description>
+            <parent>jconon_attachment:document_mono</parent>
+            <mandatory-aspects>
+                <aspect>jconon_attachment:generic_document</aspect>
+                <aspect>jconon_lincei_allegati:aspect_titolo</aspect>
+            </mandatory-aspects>
+        </type>
+        <type name="jconon_lincei_allegati:lettera_benestare_direttore">
+            <title>Lettera di benestare del Direttore dell'istituto o laboratorio ospitante sul progetto di ricerca</title>
+            <description>Lettera di benestare del Direttore dell'istituto o laboratorio ospitante sul progetto di ricerca</description>
+            <parent>jconon_attachment:document_mono</parent>
+            <mandatory-aspects>
+                <aspect>jconon_attachment:generic_document</aspect>
+                <aspect>jconon_lincei_allegati:aspect_titolo</aspect>
+            </mandatory-aspects>
+        </type>
+        <type name="jconon_lincei_allegati:tesi_laurea_magistrale">
+            <title>Tesi di laurea magistrale</title>
+            <description>Tesi di laurea magistrale</description>
+            <parent>jconon_attachment:document_mono</parent>
+            <mandatory-aspects>
+                <aspect>jconon_attachment:generic_document</aspect>
+                <aspect>jconon_lincei_allegati:aspect_titolo</aspect>
+                <aspect>jconon_lincei_allegati:aspect_link</aspect>
+            </mandatory-aspects>
+        </type>
+        <type name="jconon_lincei_allegati:situazione_economica_disagiata">
+            <title>Titolo comprovante la situazione economica disagiata</title>
+            <description>Titolo comprovante la situazione economica disagiata</description>
+            <parent>jconon_attachment:document_mono</parent>
+            <mandatory-aspects>
+                <aspect>jconon_attachment:generic_document</aspect>
+                <aspect>jconon_lincei_allegati:aspect_titolo</aspect>
+            </mandatory-aspects>
+        </type>
+        <type name="jconon_lincei_allegati:dichiarazione_perfezionamento">
+            <title>Dichiarazione relativa al corso di perfezionamento post-universitario che si intende frequentare</title>
+            <description>Dichiarazione relativa al corso di perfezionamento post-universitario che si intende frequentare</description>
+            <parent>jconon_attachment:document_mono</parent>
+            <mandatory-aspects>
+                <aspect>jconon_attachment:generic_document</aspect>
+                <aspect>jconon_lincei_allegati:aspect_titolo</aspect>
+            </mandatory-aspects>
+        </type>
+        <type name="jconon_lincei_allegati:programma_rielaborazione">
+            <title>Programma di rielaborazione del testo in vista della pubblicazione</title>
+            <description>Programma di rielaborazione del testo in vista della pubblicazione</description>
+            <parent>jconon_attachment:document_mono</parent>
+            <mandatory-aspects>
+                <aspect>jconon_attachment:generic_document</aspect>
+                <aspect>jconon_lincei_allegati:aspect_titolo</aspect>
+            </mandatory-aspects>
+        </type>
+        <type name="jconon_lincei_allegati:opera_musicologia">
+            <title>Opera di musicologia/storia/critica ed estetica musicale</title>
+            <description>Opera di musicologia/storia/critica ed estetica musicale</description>
+            <parent>jconon_attachment:document_mono</parent>
+            <mandatory-aspects>
+                <aspect>jconon_attachment:generic_document</aspect>
+                <aspect>jconon_lincei_allegati:aspect_titolo</aspect>
+            </mandatory-aspects>
+        </type>
+        <type name="jconon_lincei_allegati:fotografia_opera_arte">
+            <title>Fotografia dell'opera d'arte presentata</title>
+            <description>Fotografia dell'opera d'arte presentata</description>
+            <parent>jconon_attachment:document_mono</parent>
+            <mandatory-aspects>
+                <aspect>jconon_attachment:generic_document</aspect>
+                <aspect>jconon_lincei_allegati:aspect_titolo</aspect>
+                <aspect>jconon_lincei_allegati:aspect_link</aspect>
+            </mandatory-aspects>
+        </type>
+        <type name="jconon_lincei_allegati:progetto_didattico">
+            <title>Progetto didattico</title>
+            <description>Progetto didattico</description>
+            <parent>jconon_attachment:document_multi</parent>
+            <mandatory-aspects>
+                <aspect>jconon_attachment:generic_document</aspect>
+                <aspect>jconon_lincei_allegati:aspect_titolo</aspect>
+            </mandatory-aspects>
+        </type>
+        <type name="jconon_lincei_allegati:saggio_storia_lingua">
+            <title>Saggio di storia della lingua italiana</title>
+            <description>Saggio di storia della lingua italiana</description>
+            <parent>jconon_attachment:document_mono</parent>
+            <mandatory-aspects>
+                <aspect>jconon_attachment:generic_document</aspect>
+                <aspect>jconon_lincei_allegati:aspect_titolo</aspect>
+            </mandatory-aspects>
+        </type>
+        <type name="jconon_lincei_allegati:opera_prima">
+            <title>Opera prima/articolo/saggio</title>
+            <description>Opera prima/articolo/saggio</description>
+            <parent>jconon_attachment:document_mono</parent>
+            <mandatory-aspects>
+                <aspect>jconon_attachment:generic_document</aspect>
+                <aspect>jconon_lincei_allegati:aspect_titolo</aspect>
+            </mandatory-aspects>
+        </type>
+        <type name="jconon_lincei_allegati:opera_inedita">
+            <title>Opera inedita</title>
+            <description>Opera inedita</description>
+            <parent>jconon_attachment:document_mono</parent>
+            <mandatory-aspects>
+                <aspect>jconon_attachment:generic_document</aspect>
+                <aspect>jconon_lincei_allegati:aspect_titolo</aspect>
+            </mandatory-aspects>
+        </type>
+        <type name="jconon_lincei_allegati:opera_scientifica">
+            <title>Opera di argomento scientifico</title>
+            <description>Opera di argomento scientifico</description>
+            <parent>jconon_attachment:document_mono</parent>
+            <mandatory-aspects>
+                <aspect>jconon_attachment:generic_document</aspect>
+                <aspect>jconon_lincei_allegati:aspect_titolo</aspect>
+            </mandatory-aspects>
+        </type>
+        <type name="jconon_lincei_allegati:opera_letteraria">
+            <title>Opera di argomento letterario</title>
+            <description>Opera di argomento letterario</description>
+            <parent>jconon_attachment:document_mono</parent>
+            <mandatory-aspects>
+                <aspect>jconon_attachment:generic_document</aspect>
+                <aspect>jconon_lincei_allegati:aspect_titolo</aspect>
+            </mandatory-aspects>
+        </type>
+        <type name="jconon_lincei_allegati:elenco_pubblicazioni">
+            <title>Elenco pubblicazioni presentate</title>
+            <description>Elenco pubblicazioni presentate</description>
+            <parent>jconon_attachment:document_mono</parent>
+            <mandatory-aspects>
+                <aspect>jconon_attachment:generic_document</aspect>
+                <aspect>jconon_lincei_allegati:aspect_titolo</aspect>
+            </mandatory-aspects>
+        </type>
     </types>
     <aspects>
         <aspect name="jconon_attachment:generic_document">
@@ -1016,6 +1193,32 @@
                         <stored>false</stored>
                         <tokenised>both</tokenised>
                     </index>
+                </property>
+            </properties>
+        </aspect>
+        <!-- Lincei: titolo dell'allegato e link esterno (per i documenti troppo pesanti) -->
+        <aspect name="jconon_lincei_allegati:aspect_titolo">
+            <title>Titolo dell'allegato</title>
+            <properties>
+                <property name="jconon_lincei_allegati:titolo">
+                    <title>Titolo</title>
+                    <description>Titolo</description>
+                    <type>d:text</type>
+                    <index enabled="true">
+                        <atomic>true</atomic>
+                        <stored>false</stored>
+                        <tokenised>both</tokenised>
+                    </index>
+                </property>
+            </properties>
+        </aspect>
+        <aspect name="jconon_lincei_allegati:aspect_link">
+            <title>Link esterno dell'allegato</title>
+            <properties>
+                <property name="jconon_lincei_allegati:link">
+                    <title>Link esterno</title>
+                    <description>Link esterno</description>
+                    <type>d:text</type>
                 </property>
             </properties>
         </aspect>

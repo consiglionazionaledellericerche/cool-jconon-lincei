@@ -983,16 +983,6 @@ $F{jconon_documento_riconoscimento:data_scadenza}.length() > 0]]></printWhenExpr
 				<textFieldExpression><![CDATA[$F{label_jconon_application_dichiarazione_sanzioni_penali}]]></textFieldExpression>
 			</textField>
 		</band>
-		<band height="22" splitType="Prevent">
-			<printWhenExpression><![CDATA[$F{jconon_call:elenco_sezioni_domanda}.contains("affix_tabDichiarazioniConclusive")]]></printWhenExpression>
-			<textField textAdjust="StretchHeight">
-				<reportElement key="staticText-42" style="FONT_Bold" x="10" y="2" width="495" height="15" uuid="aa4c6c3e-eb99-4149-b181-7bece0f22981"/>
-				<textElement textAlignment="Justified" verticalAlignment="Top" markup="html">
-					<font isBold="false"/>
-				</textElement>
-				<textFieldExpression><![CDATA[$F{label_jconon_application_dichiarazione_dati_personali}]]></textFieldExpression>
-			</textField>
-		</band>
 		<band height="30">
 			<printWhenExpression><![CDATA[$F{jconon_call:elenco_sezioni_domanda}.contains("affix_tabTitoli")]]></printWhenExpression>
 			<subreport>
@@ -1094,10 +1084,6 @@ new java.util.Date():new SimpleDateFormat("dd/MM/yyyy HH:mm:ss").format(new Simp
 	</pageFooter>
 	<lastPageFooter>
 		<band height="100">
-			<image>
-				<reportElement x="442" y="0" width="72" height="52" uuid="07c63b6f-f10d-40c8-bf1c-32343dd3e1d2"/>
-				<imageExpression><![CDATA[$P{QRCODE}]]></imageExpression>
-			</image>
 			<line>
 				<reportElement x="0" y="62" width="515" height="1" uuid="3c62767d-189a-4d67-9e4d-061b43d1ca38"/>
 			</line>

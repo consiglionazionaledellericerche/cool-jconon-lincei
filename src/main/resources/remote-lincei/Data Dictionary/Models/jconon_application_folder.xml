@@ -2602,5 +2602,110 @@
                 </property>
             </properties>
         </aspect>
+        <!-- Lincei: dati anagrafici del tutor (dichiarazione per le borse di studio) -->
+        <aspect name="jconon_application:aspect_tutor">
+            <title>Tutor</title>
+            <parent>jconon_application:aspects</parent>
+            <properties>
+                <property name="jconon_application:tutor_cognome">
+                    <title>Cognome del tutor</title>
+                    <description>Cognome del tutor</description>
+                    <type>d:text</type>
+                    <index enabled="true">
+                        <atomic>true</atomic>
+                        <stored>false</stored>
+                        <tokenised>both</tokenised>
+                    </index>
+                </property>
+                <property name="jconon_application:tutor_nome">
+                    <title>Nome del tutor</title>
+                    <description>Nome del tutor</description>
+                    <type>d:text</type>
+                    <index enabled="true">
+                        <atomic>true</atomic>
+                        <stored>false</stored>
+                        <tokenised>both</tokenised>
+                    </index>
+                </property>
+                <property name="jconon_application:tutor_data_nascita">
+                    <title>Data di nascita del tutor</title>
+                    <description>Data di nascita del tutor</description>
+                    <type>d:date</type>
+                </property>
+                <property name="jconon_application:tutor_luogo_nascita">
+                    <title>Luogo di nascita del tutor</title>
+                    <description>Luogo di nascita del tutor</description>
+                    <type>d:text</type>
+                    <index enabled="true">
+                        <atomic>true</atomic>
+                        <stored>false</stored>
+                        <tokenised>both</tokenised>
+                    </index>
+                </property>
+                <property name="jconon_application:tutor_codice_fiscale">
+                    <title>Codice fiscale del tutor</title>
+                    <description>Codice fiscale del tutor</description>
+                    <type>d:text</type>
+                    <index enabled="true">
+                        <atomic>true</atomic>
+                        <stored>false</stored>
+                        <tokenised>both</tokenised>
+                    </index>
+                </property>
+                <property name="jconon_application:tutor_qualifica">
+                    <title>Qualifica del tutor</title>
+                    <description>Qualifica del tutor</description>
+                    <type>d:text</type>
+                    <index enabled="true">
+                        <atomic>true</atomic>
+                        <stored>false</stored>
+                        <tokenised>both</tokenised>
+                    </index>
+                </property>
+                <property name="jconon_application:tutor_ente">
+                    <title>Ente di appartenenza del tutor</title>
+                    <description>Ente di appartenenza del tutor</description>
+                    <type>d:text</type>
+                    <index enabled="true">
+                        <atomic>true</atomic>
+                        <stored>false</stored>
+                        <tokenised>both</tokenised>
+                    </index>
+                </property>
+                <property name="jconon_application:tutor_email">
+                    <title>Email del tutor</title>
+                    <description>Email del tutor</description>
+                    <type>d:text</type>
+                    <index enabled="true">
+                        <atomic>true</atomic>
+                        <stored>false</stored>
+                        <tokenised>both</tokenised>
+                    </index>
+                </property>
+            </properties>
+        </aspect>
+        <!-- Lincei: allegati troppo pesanti inviati con un cloud privato -->
+        <aspect name="jconon_application:aspect_cloud_privato">
+            <title>Cloud privato per gli allegati</title>
+            <parent>jconon_application:aspects</parent>
+            <properties>
+                <property name="jconon_application:fl_cloud_privato">
+                    <title>Necessità di utilizzare un cloud privato</title>
+                    <description>Necessità di utilizzare un cloud privato, senza password e sempre accessibile, per inviare i documenti</description>
+                    <type>d:boolean</type>
+                    <mandatory>true</mandatory>
+                </property>
+                <property name="jconon_application:link_cloud_privato">
+                    <title>Link esterno</title>
+                    <description>Link esterno</description>
+                    <type>d:text</type>
+                    <index enabled="true">
+                        <atomic>true</atomic>
+                        <stored>false</stored>
+                        <tokenised>both</tokenised>
+                    </index>
+                </property>
+            </properties>
+        </aspect>
     </aspects>
 </model>
