@@ -22,7 +22,7 @@
     <parent>
         <groupId>it.cnr.si.cool.jconon</groupId>
         <artifactId>cool-jconon-parent</artifactId>
-        <version>6.0.1</version>
+        <version>6.0.5</version>
     </parent>
 
     <artifactId>cool-jconon-lincei</artifactId>
