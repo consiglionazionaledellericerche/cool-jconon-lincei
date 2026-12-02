@@ -18,4 +18,4 @@ cool-jconon-lincei:
   - ./webapp_logs:/logs
   - /tmp
   - /work/
-  command: java -Dspring.profiles.active=lincei -Xmx256m -Xss512k -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=*:8787 -Duser.language=it -Djava.security.egd=file:/dev/./urandom -jar /opt/selezioni-lincei.war
+  command: java -Dspring.profiles.active=lincei -Xmx256m -Xss512k -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=0.0.0.0:8787 -Duser.language=it -Djava.security.egd=file:/dev/./urandom -jar /opt/selezioni-lincei.war
