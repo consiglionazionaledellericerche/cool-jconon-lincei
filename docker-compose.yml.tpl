@@ -1,6 +1,5 @@
 cool-jconon-lincei:
   image: docker.si.cnr.it/##{CONTAINER_ID}##
-  mem_limit: 1g
   read_only: true
   environment:
   - LANG=it_IT.UTF-8
